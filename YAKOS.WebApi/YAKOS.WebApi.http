@@ -1,0 +1,6 @@
+@YAKOS.WebApi_HostAddress = http://localhost:5260
+
+GET {{YAKOS.WebApi_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

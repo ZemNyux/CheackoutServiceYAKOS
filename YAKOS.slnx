@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="YAKOS.BLL/YAKOS.BLL.csproj" />
+  <Project Path="YAKOS.WebApi/YAKOS.WebApi.csproj" />
+</Solution>
